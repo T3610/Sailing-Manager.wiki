@@ -1,4 +1,4 @@
-DSC Sailing Manager
+DSC Sailing Manager - [https://racing.dorchestersailingclub.org.uk](https://racing.dorchestersailingclub.org.uk)
 
 # Introduction
 This system was developed to assist OOD’s and anybody running dinghy racing to run accurate races easily. The system was first introduced in April 2021.
@@ -29,8 +29,7 @@ As an OOD, you can enter the results from the race into the system. This is simi
 ### Pursuit Racing
 Once the start sequence is completed, you need to find somewhere you can be stationary and see every boat as they complete each lap. As each boat passes the point, press the ‘ADD LAP’ button and the lap number will increase for that boat and they will move to the bottom of the list.
 ![](https://racing.dorchestersailingclub.org.uk/static/img/documentation/enterResults.jpg)
-Just before the race is completed, you will need to get on the water and head to the lapping mark - then note down the sail number of each boat from that point as you drive around the fleet backwards. Once you have noted the order of all the boats, use the website to press finish consecutively in the same order as the boats were after the lapping mark. You do not need to take account of the position of the leader the system will work this out automatically.
-If a boat retires or does not start, press the options button and then the relevant button.
+Just before the race is completed, you will need to get on the water and head to the lapping mark - then note down (on paper as the tablet doesn't have 4G) the sail number of each boat from that point as you drive around the fleet backwards. Once you have noted the order of all the boats, use the website to press finish consecutively in the same order as the boats were after the lapping mark. You do not need to take account of the position of the leader as the system will work this out automatically. If a boat retires or does not start, press the options button and then the relevant button.
 When you switch to race 2, make sure that you press the blue button to switch to the second results page.
 ## Viewing the results
 Results can be viewed at https://racing.dorchestersailingclub.org.uk/results
